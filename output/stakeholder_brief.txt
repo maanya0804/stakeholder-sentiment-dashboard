@@ -1,0 +1,128 @@
+
+================================================
+  STAKEHOLDER SENTIMENT INTELLIGENCE BRIEF
+  Prepared by: Maanya Saikia
+  Methodology: VADER Sentiment Analysis
+  Data Source: AmbitionBox Employee Reviews
+================================================
+
+EXECUTIVE SUMMARY
+-----------------
+This brief analyses employee sentiment across three major Indian corporates —
+Infosys, ICICI Bank, and Tata Steel — based on a sample of 150 reviews.
+Findings are intended to surface experience gaps and inform stakeholder
+engagement strategy.
+
+
+================================================
+  INFOSYS
+================================================
+  Reviews Analysed : 50
+  Avg Rating       : 3.02 / 5.0
+  Avg Sentiment    : 0.260 (-1 negative to +1 positive)
+  Positive Reviews : 33 (66%)
+  Neutral Reviews  : 2 (4%)
+  Negative Reviews : 15 (30%)
+
+WHAT EMPLOYEES APPRECIATE:
+  + When laid off, got 5 months severance.Also got lead promotion when 10 years completed. Location constrains, most time pe
+  + It was my first company in my it career, i started my journey from there, i am very great full for that. World class cam
+
+WHAT NEEDS ATTENTION:
+  - Dislikes
+Worked from the Indian govt client office. Felt like Infosys forgot us. Never saw any Infosys events being orga
+  - Likes
+Hybrid. It's not about company. Company is good. Few managers are ****"
+
+Dislikes
+Stupid managers give low rating 
+
+ANALYST SIGNAL:
+  POSITIVE — employees broadly report satisfactory experience.
+
+RECOMMENDED CXO ACTION:
+  Review top negative themes for immediate stakeholder engagement priority.
+  High positive sentiment areas can be leveraged in employer branding.
+
+
+================================================
+  ICICI
+================================================
+  Reviews Analysed : 51
+  Avg Rating       : 3.31 / 5.0
+  Avg Sentiment    : 0.205 (-1 negative to +1 positive)
+  Positive Reviews : 30 (58%)
+  Neutral Reviews  : 1 (1%)
+  Negative Reviews : 20 (39%)
+
+WHAT EMPLOYEES APPRECIATE:
+  + Likes
+Support from the Manager side and shift timings, salary and bonus regarding.
+
+Dislikes
+Business management behavio
+  + Likes
+ICICI Bank is my first work station,I like to do join in future if possible.
+
+Dislikes
+Timing and holiday policy i
+
+WHAT NEEDS ATTENTION:
+  - Likes
+Your job is secure at ICICI, if you performs well most of the time but sometimes not performs well, no worries reg
+  - Likes
+Nothing
+
+Dislikes
+Job security is very low , There is 0 work satisfaction,very very poor management and company is
+
+ANALYST SIGNAL:
+  POSITIVE — employees broadly report satisfactory experience.
+
+RECOMMENDED CXO ACTION:
+  Review top negative themes for immediate stakeholder engagement priority.
+  High positive sentiment areas can be leveraged in employer branding.
+
+
+================================================
+  TATA
+================================================
+  Reviews Analysed : 51
+  Avg Rating       : 3.71 / 5.0
+  Avg Sentiment    : 0.415 (-1 negative to +1 positive)
+  Positive Reviews : 40 (78%)
+  Neutral Reviews  : 2 (3%)
+  Negative Reviews : 9 (17%)
+
+WHAT EMPLOYEES APPRECIATE:
+  + Likes
+Working at Tata Steel uisl is deeply rewording due to the tata group's ethical culture and focus on employees welf
+  + Likes
+Only for job secured .
+
+Dislikes
+Poor management, you will always face a difference gap between officers and emplo
+
+WHAT NEEDS ATTENTION:
+  - Likes
+Ethics and work culture
+
+Dislikes
+Sudden duty roster manipulation.
+No planned properly
+
+Work Details
+Rotational sc
+  - Likes
+Its a fraud company after from 2018.
+
+Dislikes
+It's PMS appraisal system is very partiality & low mentality thinki
+
+ANALYST SIGNAL:
+  POSITIVE — employees broadly report satisfactory experience.
+
+RECOMMENDED CXO ACTION:
+  Review top negative themes for immediate stakeholder engagement priority.
+  High positive sentiment areas can be leveraged in employer branding.
+
